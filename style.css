@@ -5,3 +5,41 @@ body {
     background-size: cover;
     position: relative;
 }
+.gate-subjects {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 15px;
+    align-items: start;
+}
+
+.gate-subjects > div {
+    min-width: 0;
+}
+
+.gate-subjects ul {
+    padding-left: 20px;
+    margin-top: 6px;
+}
+
+.gate-subjects li {
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.gate-subjects > div > ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+@media (max-width: 1000px) {
+    .gate-subjects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .gate-subjects {
+        grid-template-columns: 1fr;
+    }
+}
